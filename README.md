@@ -6,8 +6,8 @@ J'aime particulièrement l'optimisation, en C++ notamment, et la construction de
 
 ## Projets
 
-- [XRPL Visualizer](https://github.com/Noahxel/XRPL-Visualizer) : le XRP Ledger en 3D et en temps réel, avec Nicolas Poupon. Prix Pixel Meets Chain de XRPL Commons à Hack the Block 2026. [Voir la démo](https://xrplvisualizer.vercel.app)
-- Cube Monde (dépôt privé) : un jeu voxel en coopération avec Lucas Holczinger. J'ai écrit le générateur de monde en C++ natif, dix fois plus rapide que la version GDScript.
+- [XRPL Visualizer](https://github.com/Noahxel/XRPL-Visualizer) : le XRP Ledger en 3D et en temps réel. Prix Pixel Meets Chain de XRPL Commons à Hack the Block 2026. [Voir la démo](https://xrplvisualizer.vercel.app)
+- Cube Monde (dépôt privé) : un jeu voxel en coopération. J'ai écrit le générateur de monde en C++ natif, dix fois plus rapide que la version GDScript.
 - [EpiPlace](https://github.com/Noahxel/EpiPlace) : une toile de pixels partagée, jouable depuis Discord et le web, entièrement serverless sur Google Cloud.
 - [R-Type](https://github.com/Noahxel/R-Type) et [Zappy](https://github.com/Noahxel/Zappy) : des jeux en réseau en C et C++, projets Epitech.
 
